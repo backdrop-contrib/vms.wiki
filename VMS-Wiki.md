@@ -1,1 +1,0 @@
-* [Example setup](https://github.com/backdrop-contrib/vms/wiki/Example-setup)
